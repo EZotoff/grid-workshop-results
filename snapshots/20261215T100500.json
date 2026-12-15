@@ -1,0 +1,60 @@
+{
+ "announcements": 0,
+ "generated_at": "2026-12-15T10:05:00+00:00",
+ "hints": [
+  {
+   "rung": "R0",
+   "team": "team-2"
+  },
+  {
+   "rung": "R1",
+   "team": "team-2"
+  },
+  {
+   "rung": "setup/install",
+   "team": "team-2"
+  },
+  {
+   "rung": "RT",
+   "team": "team-2"
+  },
+  {
+   "rung": "R0",
+   "team": "team-3"
+  },
+  {
+   "rung": "RT",
+   "team": "team-3"
+  }
+ ],
+ "results": [
+  {
+   "mean": 0.0,
+   "rung": "single",
+   "strategy": "SingleAgentRunner",
+   "team": "team-2",
+   "worst": 0.0
+  },
+  {
+   "mean": 0.0,
+   "rung": "single",
+   "strategy": "SingleAgentRunner",
+   "team": "team-3",
+   "worst": 0.0
+  },
+  {
+   "mean": 0.0,
+   "rung": "single",
+   "strategy": "SingleAgentRunner",
+   "team": "team-1",
+   "worst": 0.0
+  },
+  {
+   "mean": 0.0,
+   "rung": "single",
+   "strategy": "SingleAgentRunner",
+   "team": "team-4",
+   "worst": 0.0
+  }
+ ]
+}

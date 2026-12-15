@@ -1,6 +1,6 @@
 # Grid workshop — live leaderboard
 
-Snapshot: 2026-12-15T10:00:02+00:00
+Snapshot: 2026-12-15T10:05:00+00:00
 
 Ranked by worst-case score first, then mean. A rung with a hint is not counted as mastery.
 
@@ -8,3 +8,5 @@ Ranked by worst-case score first, then mean. A rung with a hint is not counted a
 |---|---|---|---|---|---|
 | 1 | team-2 | single | SingleAgentRunner | 0.0 | 0.0 |
 | 2 | team-3 | single | SingleAgentRunner | 0.0 | 0.0 |
+| 3 | team-1 | single | SingleAgentRunner | 0.0 | 0.0 |
+| 4 | team-4 | single | SingleAgentRunner | 0.0 | 0.0 |
